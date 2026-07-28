@@ -1,0 +1,49 @@
+# Volume of Sphere in Java
+
+A simple Java program that calculates the **volume of a sphere** based on the radius entered by the user.
+
+## 📌 Formula Used
+
+\[
+\text{Volume} = \frac{4}{3} \times \pi \times r^3
+\]
+
+Where:
+- **π (pi)** = 3.1415
+- **r** = Radius of the sphere
+
+## 💻 Technologies Used
+
+- Java
+- Scanner Class (`java.util.Scanner`)
+
+## 📂 Project Structure
+
+```
+Basic_In_Java/
+└── VolumeOfSphere.java
+```
+
+## ▶️ How to Run
+
+1. Clone the repository.
+2. Open the project in your preferred Java IDE (IntelliJ IDEA, Eclipse, VS Code, etc.).
+3. Compile and run `VolumeOfSphere.java`.
+4. Enter the radius when prompted.
+
+## 🖥️ Example Output
+
+```
+Enter the value of radius : 5
+The volume of the sphere is : 523.5833333333334
+```
+
+## 📖 Code Highlights
+
+- Takes user input using the `Scanner` class.
+- Uses the mathematical formula for the volume of a sphere.
+- Displays the calculated result.
+## Author
+Alok Raj
+--
+⭐ If you found this project helpful, consider giving it a star!
